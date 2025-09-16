@@ -1,0 +1,36 @@
+<table border="1">
+    <tr>
+        <td>ID</td>
+        <td>Name</td>
+        <td>Details</td>
+        <td>Price</td>
+        <td>action</td>
+    </tr>
+
+
+<% for (let i=0;i<mydata.length;i++){ %>
+    <tr>
+        <td>
+            <%=i+1%>
+        </td>
+
+        <td>
+            <%=mydata[i].pname %>
+        </td>
+
+         <td>
+            <%=mydata[i].pdetails %>
+        </td>
+
+         <td>
+            <%=mydata[i].pprice %>
+        </td>
+        <td>
+            <a href="/Edit-product<%= mydata[i]._id %>">Edit </a> | 
+            <a href="/delete-product/<%= mydata[i]._id %>">Delete</a> 
+        </td>
+    </tr>
+
+    <%}%>
+
+    </table>
